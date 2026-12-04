@@ -243,7 +243,6 @@ function MemoryScene({ onBack }: { onBack: () => void }) {
             >
               <div className="polaroid-image">
                 <img src={item.image} alt="" onError={(event) => { event.currentTarget.style.display = 'none' }} />
-                <Flower2 className="image-fallback" />
               </div>
               {item.caption && <strong>{item.caption}</strong>}
               {item.date && <span>{item.date}</span>}
@@ -383,7 +382,7 @@ function SecretScene({ unlocked, onBack }: { unlocked: boolean; onBack: () => vo
         <motion.article className="secret-message" initial={{ y: 30, scale: 0.92, opacity: 0 }} animate={{ y: 0, scale: 1, opacity: 1 }} transition={{ delay: 0.35 }}>
           <Sparkles className="secret-sparkles" />
           <p className="eyebrow">YOU FOUND THE LITTLE SECRET!</p>
-          <h1>Untuk {birthday.recipientName},</h1>
+          <h1>Untuk <span>{birthday.recipientName},</span></h1>
           <p>{birthday.finalMessage}</p>
           <strong>{birthday.signature} ♡</strong>
         </motion.article>
