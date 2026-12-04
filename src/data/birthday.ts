@@ -22,7 +22,7 @@ hadir kamu didunia ini adalah kebagiaan, cinta dan hadiah yang tak ternilai untu
 
 semoga doa-doa dan impian kamu terwujud!!`,
   finalMessage:
-    'Kalau kamu sudah sampai di titik ini, berarti kamu sudah membuka semua bagian kecil dari "semesta" yang aku buat khusus buat kamu. Aku cuma mau bilang satu hal lagi: aku sayang banget sama kamu, lebih dari yang bisa aku rangkum lewat kata-kata atau baris kode di halaman ini. Terima kasih sudah memilih aku untuk berjalan di sampingmu. Mari kita buat lebih banyak kenangan lagi tahun ini, tahun depan, dan seterusnya.',
+    'Kalau kamu sudah sampai di titik ini, berarti kamu sudah membuka semua bagian kecil dari "semesta" yang aku buat khusus buat kamu. Aku cuma mau bilang satu hal lagi: aku sayang banget sama kamu, lebih dari yang bisa aku rangkum lewat kata-kata atau baris kode di halaman ini. Terima kasih sudah memilih aku untuk berjalan di sampingmu. Ayo kita buat lebih banyak kenangan lagi diakhir tahun ini, tahun depan dan seterusnya.',
   signature: '-kekasih mu, berbinar',
   musicAssetPath: '/audio/backsound.mp3',
 }
