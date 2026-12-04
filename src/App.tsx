@@ -313,10 +313,12 @@ function LetterScene({ onBack, onOpened }: { onBack: () => void; onOpened: () =>
             <span className="tap-copy">Tap the envelope to open</span>
           </motion.div>
         ) : (
-          <motion.article className="letter-paper" key="letter" initial={{ y: 40, scale: 0.9, opacity: 0 }} animate={{ y: 0, scale: 1, opacity: 1 }}>
-            <div className="letter-flower">♡</div>
-            <p>{revealed}<span className="type-cursor" /></p>
-          </motion.article>
+          <motion.div className="letter-positioner" key="letter" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+            <motion.article className="letter-paper" initial={{ y: 40, scale: 0.9, opacity: 0 }} animate={{ y: 0, scale: 1, opacity: 1 }}>
+              <div className="letter-flower">♡</div>
+              <p>{revealed}<span className="type-cursor" /></p>
+            </motion.article>
+          </motion.div>
         )}
       </AnimatePresence>
       <button className="back-fab" onClick={onBack}><ArrowLeft size={16} /> Garden</button>

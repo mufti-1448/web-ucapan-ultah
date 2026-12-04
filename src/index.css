@@ -155,7 +155,7 @@ button:disabled { cursor: default; }
 
 @media (max-width: 600px) {
   .persistent-music { right:10px;top:10px; }
-  .music-player { width:42px;padding:5px;overflow:hidden; } .music-player input { display:none; } .music-player svg:nth-of-type(1) { display:none; }
+  .music-player { width:42px;padding:5px;overflow:hidden; } .music-player input { display:none; } .music-player > svg { display:none; }
   .scene-garden .persistent-music,.scene-memory .persistent-music,.scene-letter .persistent-music,.scene-cake .persistent-music,.scene-game .persistent-music,.scene-secret .persistent-music { top:64px; }
   .game-hud { left:8px;right:8px;top:8px;height:48px;border-radius:14px;padding-right:5px; }
   .hud-home { width:42px;padding:0;justify-content:center; } .hud-home span { display:none; }
@@ -190,6 +190,125 @@ button:disabled { cursor: default; }
   .secret-message > p:not(.eyebrow) { margin:.55em 0;font-size:clamp(1rem,2.8vh,1.2rem);line-height:1.35; }
   .secret-message strong { margin-top:10px; }
   .secret-sparkles { width:34px;height:34px;margin-bottom:8px; }
+}
+
+.app.scene-welcome .persistent-music { left:18px;right:auto; }
+.garden-map { inset:138px 5% 24px; }
+.scene-title,.cake-title { top:138px; }
+.polaroid-stage { top:58%; }
+.cake-wrap { top:60%; }
+.mini-game { inset:138px 18px 18px; }
+.music-player { height:44px;padding:4px; }
+.music-player button { width:36px;height:36px; }
+.hud-home,.memory-nav button,.back-fab { min-height:44px; }
+.memory-nav button { width:44px;height:44px; }
+.hud-reset { width:44px;height:44px;margin-left:4px; }
+.game-status button { min-height:44px;padding:0 12px; }
+.lightbox-close { width:44px;height:44px; }
+.app button:focus-visible { outline:2px solid var(--gold);outline-offset:3px; }
+.letter-positioner { position:fixed;z-index:12;inset:138px 0 24px;display:grid;place-items:center;pointer-events:none; }
+.letter-paper { position:relative;left:auto;right:auto;top:auto;translate:none;margin:0;max-height:100%;pointer-events:auto; }
+
+@media (max-width: 900px) {
+  .garden-map { inset:138px 10px 24px; }
+  .mini-game { inset:138px 18px 18px; }
+  .mini-game .game-status { width:min(720px,calc(100% - 160px));align-self:flex-start; }
+}
+
+@media (max-width: 600px) {
+  .app.scene-welcome .persistent-music { left:10px; }
+  .music-player { width:44px;padding:4px; }
+  .garden-map { inset:112px 8px 38px; }
+  .scene-title { top:120px; }
+  .polaroid-stage { top:51%; }
+  .cake-title { top:120px;width:calc(100% - 32px); }
+  .mini-game { inset:112px 8px 8px; }
+  .mini-game .game-status { width:calc(100% - 52px); }
+  .garden-progress { width:min(220px,calc(100% - 120px)); }
+  .back-fab { display:none; }
+  .letter-positioner { inset:112px 0 24px; }
+}
+
+@media (max-height: 680px) {
+  .garden-map { inset:138px 10px 38px; }
+  .map-heading { margin-bottom:4px; }
+  .map-heading p { margin:0 0 4px;font-size:.55rem; }
+  .map-heading h1 { font-size:1.55rem; }
+  .destinations { gap:5px;padding-bottom:0; }
+  .destination { height:112px;padding:8px 6px; }
+  .destination:last-child { height:94px; }
+  .destination-icon { top:12px;width:34px;height:34px; }
+  .destination-glow { top:7px;width:54px;height:54px; }
+  .scene-title { top:138px; }
+  .scene-title h1 { font-size:clamp(1.5rem,4vh,2rem); }
+  .polaroid-stage { top:65%;height:220px;transform:translate(-50%,-50%); }
+  .polaroid { top:0;left:45px;width:190px;height:230px;border-width:7px;border-bottom-width:34px; }
+  .polaroid-image { height:150px; }
+  .polaroid strong { margin:6px 7px 0;font-size:.85rem; }
+  .memory-nav { bottom:8px; }
+  .cake-title { top:138px;width:calc(100% - 32px); }
+  .cake-title .birthday-greeting { margin-bottom:6px;font-size:clamp(.68rem,1.8vh,.82rem);line-height:1.35; }
+  .cake-title h1 { margin-top:4px;font-size:clamp(1.45rem,4vh,2rem);line-height:1.05; }
+  .cake-wrap { top:67%;transform:translate(-50%,-50%) scale(.52); }
+  .blow-button { bottom:38px; }
+  .mini-game { inset:138px 18px 8px; }
+}
+
+@media (max-height: 680px) and (max-width: 600px) {
+  .garden-map { inset:112px 8px 38px; }
+  .scene-title { top:120px; }
+  .cake-title { top:114px; }
+  .destination:last-child { height:94px; }
+  .mini-game { inset:112px 8px 8px; }
+}
+
+@media (max-height: 500px) {
+  .welcome-content { top:52%;width:min(820px,calc(100% - 32px)); }
+  .welcome-content h1 { margin:8px 0 6px;font-size:clamp(1.8rem,5vh,2.4rem);line-height:1; }
+  .welcome-content > p { margin:8px 0;font-size:clamp(.95rem,2.6vh,1.15rem); }
+  .enter-button { min-height:44px;margin-top:8px;padding:0 20px; }
+  .countdown { height:48px;margin-top:18px;gap:6px; }
+  .countdown div { min-width:60px; }
+  .countdown strong { font-size:1rem; }
+  .countdown span { margin-top:4px; }
+  .scene-title { top:128px; }
+  .scene-title p,.scene-title span { display:none; }
+  .scene-title h1 { margin:0;font-size:1.5rem; }
+  .polaroid-stage { top:68%;height:196px; }
+  .polaroid { height:168px; }
+  .polaroid-image { height:92px; }
+  .memory-nav { bottom:8px; }
+  .garden-map { inset:138px 10px 38px; }
+  .map-heading { margin-bottom:2px; }
+  .map-heading p { display:none; }
+  .map-heading h1 { font-size:1.3rem; }
+  .destinations { grid-template-columns:repeat(3,1fr);gap:4px;padding-bottom:0; }
+  .destination,.destination:last-child { grid-column:auto;width:100%;justify-self:stretch;height:82px;padding:6px 4px 4px;border-radius:36px 36px 12px 12px; }
+  .destination-icon { top:5px;width:28px;height:28px; }
+  .destination-glow { top:0;width:42px;height:42px; }
+  .destination strong { font-size:.65rem;line-height:1.05;text-align:center; }
+  .destination > span:not(.destination-glow) { display:none; }
+  .cake-title { top:128px;width:calc(100% - 32px); }
+  .cake-title .birthday-greeting { display:none; }
+  .cake-title h1 { margin:0;font-size:clamp(1.05rem,3vh,1.3rem);line-height:1.05; }
+  .cake-wrap { top:66%;transform:translate(-50%,-50%) scale(.38); }
+  .blow-button { bottom:8px; }
+  .mini-game { inset:138px 18px 8px; }
+  .game-icon { display:none; }
+  .game-overlay { padding:8px; }
+  .game-overlay h2 { margin:4px 0;font-size:1.8rem; }
+  .game-overlay p:not(.eyebrow) { margin:4px 0;font-size:.8rem; }
+  .game-overlay .primary-button { min-height:44px;margin-top:8px;padding:0 18px; }
+}
+
+@media (max-height: 500px) and (max-width: 600px) {
+  .welcome-content { top:48%;width:calc(100% - 32px); }
+  .welcome-content h1 { margin:4px 0;font-size:clamp(1.5rem,5.5vh,2rem); }
+  .welcome-content > p { margin:6px 0;font-size:1rem; }
+  .countdown { width:min(300px,100%);height:46px;gap:4px; }
+  .enter-button { min-height:44px;margin-top:6px; }
+  .garden-map { inset:112px 8px 38px; }
+  .mini-game { inset:112px 8px 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

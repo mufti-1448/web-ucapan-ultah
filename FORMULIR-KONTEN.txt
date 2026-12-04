@@ -50,14 +50,14 @@ Simpan foto di folder public/memories/ dan tulis path seperti:
 
 KENANGAN 1
 Path foto: foto1.jpeg
-Caption:
+Caption:PKKMB Moment
 Tanggal atau label opsional: 5/10/26
 Deskripsi opsional:Momen di mana semuanya mulai terasa berbeda—dan aku sadar aku ingin mengenalmu lebih jauh lagi.
 
 
 KENANGAN 2
 Path foto: foto2.jpeg
-Caption: foto si kecik
+Caption: Tiny Audrey, Maximum Cuteness
 Tanggal atau label opsional:
 Deskripsi opsional:Salah satu hari sederhana yang selalu berhasil bikin aku senyum tiap kali melihat foto ini lagi.
 
@@ -66,11 +66,11 @@ KENANGAN 3
 Path foto: foto3.jpeg
 Caption:
 Tanggal atau label opsional:
-Deskripsi opsional:
+Deskripsi opsional:Kecantikan mu selalu terpampang digedung TULT
 
 KENANGAN 4
 Path foto: foto4.jpeg
-Caption:
+Caption:Happy birthday pretty!!
 Tanggal atau label opsional:
 Deskripsi opsional:
 
