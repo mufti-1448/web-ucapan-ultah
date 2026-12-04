@@ -17,7 +17,6 @@ export function GameHUD({ hearts, discovered, percentage, onHome, onReset }: Pro
         <span>Garden</span>
       </button>
       <div className="hud-player">
-        <span className="hud-avatar">{birthday.recipientName.slice(0, 1)}</span>
         <strong>{birthday.recipientName}</strong>
       </div>
       <div className="hud-stats">

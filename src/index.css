@@ -75,8 +75,7 @@ button:disabled { cursor: default; }
 .game-hud { position:absolute; z-index:45; left:18px; right:18px; top:18px; height:54px; display:flex; align-items:center; border-radius:18px; background:rgba(22,15,27,.78); border:1px solid rgba(243,201,214,.12); backdrop-filter:blur(14px); padding:6px 12px 6px 6px; }
 .hud-home,.hud-reset { border:0; color:var(--cream); background:transparent; }
 .hud-home { height:42px; display:flex; align-items:center; gap:8px; padding:0 12px; border-right:1px solid rgba(255,255,255,.1); }
-.hud-player { display:flex; align-items:center; gap:8px; margin-left:10px; }
-.hud-avatar { width:34px; height:34px; border-radius:50%; display:grid; place-items:center; background:var(--blush); color:var(--deep); font-family:"Playfair Display"; }
+.hud-player { display:flex; align-items:center; margin-left:10px; }
 .hud-stats { margin-left:auto; display:flex; align-items:center; gap:16px; }
 .hud-stats span { display:flex; align-items:center; gap:5px; color:var(--blush); font-size:.78rem; }
 .progress-ring { width:38px;height:38px;border-radius:50%;justify-content:center;background:radial-gradient(circle,#382333 55%,transparent 57%),conic-gradient(var(--rose) var(--progress),rgba(255,255,255,.1) 0);font-size:.62rem!important;color:var(--cream)!important; }
@@ -160,7 +159,7 @@ button:disabled { cursor: default; }
   .scene-garden .persistent-music,.scene-memory .persistent-music,.scene-letter .persistent-music,.scene-cake .persistent-music,.scene-game .persistent-music,.scene-secret .persistent-music { top:64px; }
   .game-hud { left:8px;right:8px;top:8px;height:48px;border-radius:14px;padding-right:5px; }
   .hud-home { width:42px;padding:0;justify-content:center; } .hud-home span { display:none; }
-  .hud-player { margin-left:5px; } .hud-player strong { display:none; } .hud-avatar { width:32px;height:32px; }
+  .hud-player { margin-left:8px; } .hud-player strong { font-size:.8rem; }
   .hud-stats { gap:7px; } .hud-stats span { font-size:.72rem; } .progress-ring { width:34px;height:34px; } .hud-reset { display:none; }
   .welcome-content { top:43%; } .welcome-content h1 { font-size:clamp(3.1rem,16vw,5rem); } .moon { width:150px;right:-35px;top:4%; }
   .welcome-garden { height:26%; } .garden-lantern { bottom:45px; } .enter-button { min-height:54px;padding:0 20px;font-size:.68rem; }
