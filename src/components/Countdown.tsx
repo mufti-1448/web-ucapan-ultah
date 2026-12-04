@@ -1,17 +1,18 @@
 import { useCountdown } from '../hooks/useCountdown'
+import { birthday } from '../data/birthday'
 
 export function Countdown() {
   const countdown = useCountdown()
 
   if (countdown.state === 'today') {
-    return <div className="countdown today"><strong>Today is your day, Michi ♡</strong></div>
+    return <div className="countdown today"><strong>Hari ini harimu, {birthday.recipientName} ♡</strong></div>
   }
   if (countdown.state === 'after') {
     return <div className="countdown today"><strong>Still your birthday season ♡</strong></div>
   }
 
   return (
-    <div className="countdown" aria-label="Countdown to Michi's birthday">
+    <div className="countdown" aria-label={`Countdown to ${birthday.recipientName}'s birthday`}>
       {[
         ['DAYS', countdown.days],
         ['HRS', countdown.hours],

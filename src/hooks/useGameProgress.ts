@@ -19,7 +19,7 @@ const initialProgress: Progress = {
 export function useGameProgress() {
   const [progress, setProgress] = useState<Progress>(() => {
     try {
-      const saved = localStorage.getItem('michi-universe-progress')
+      const saved = localStorage.getItem('audrey-universe-progress')
       return saved ? { ...initialProgress, ...JSON.parse(saved) } : initialProgress
     } catch {
       return initialProgress
@@ -27,7 +27,7 @@ export function useGameProgress() {
   })
 
   useEffect(() => {
-    localStorage.setItem('michi-universe-progress', JSON.stringify(progress))
+    localStorage.setItem('audrey-universe-progress', JSON.stringify(progress))
   }, [progress])
 
   const mark = (key: keyof Progress, value: boolean | number = true) =>

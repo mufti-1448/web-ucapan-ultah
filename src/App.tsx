@@ -109,7 +109,7 @@ export default function App() {
                 {birthday.mainTitle}
               </motion.h1>
               <motion.p initial={{ y: 18, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.55 }}>
-                Made with love, just for Michi.
+                {birthday.tagline}
               </motion.p>
               <motion.button
                 className="enter-button"
@@ -169,7 +169,7 @@ function GardenScene({ progress, goTo }: { progress: ReturnType<typeof useGamePr
       <div className="garden-island" />
       <div className="garden-map">
         <div className="map-heading">
-          <p>WELCOME HOME, MICHI</p>
+          <p>WELCOME HOME, {birthday.recipientName.toUpperCase()}</p>
           <h1>Your little garden</h1>
         </div>
         <div className="destinations">
@@ -234,18 +234,18 @@ function MemoryScene({ onBack }: { onBack: () => void }) {
           const offset = index - selected
           return (
             <motion.button
-              key={item.caption}
+              key={item.image}
               className="polaroid"
               onClick={() => { setSelected(index); setLightbox(true) }}
               animate={{ x: `${offset * 72}%`, scale: offset === 0 ? 1 : 0.78, rotate: offset * 5, opacity: Math.abs(offset) > 1 ? 0 : 1, zIndex: 10 - Math.abs(offset) }}
               transition={{ type: 'spring', stiffness: 180, damping: 22 }}
-              aria-label={`Open memory: ${item.caption}`}
+              aria-label={`Open memory: ${item.caption || `memory ${index + 1}`}`}
             >
               <div className="polaroid-image">
                 <img src={item.image} alt="" onError={(event) => { event.currentTarget.style.display = 'none' }} />
                 <Flower2 className="image-fallback" />
               </div>
-              <strong>{item.caption}</strong>
+              {item.caption && <strong>{item.caption}</strong>}
               {item.date && <span>{item.date}</span>}
             </motion.button>
           )
@@ -261,8 +261,8 @@ function MemoryScene({ onBack }: { onBack: () => void }) {
           <motion.div className="lightbox" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setLightbox(false)}>
             <motion.div className="lightbox-card" initial={{ scale: 0.85, y: 20 }} animate={{ scale: 1, y: 0 }} onClick={(event) => event.stopPropagation()}>
               <button className="lightbox-close" onClick={() => setLightbox(false)} aria-label="Close memory"><X /></button>
-              <img src={memory.image} alt={memory.caption} onError={(event) => { event.currentTarget.style.display = 'none' }} />
-              <h2>{memory.caption}</h2>
+              <img src={memory.image} alt={memory.caption || `Kenangan ${selected + 1}`} onError={(event) => { event.currentTarget.style.display = 'none' }} />
+              {memory.caption && <h2>{memory.caption}</h2>}
               {memory.description && <p>{memory.description}</p>}
             </motion.div>
           </motion.div>
@@ -309,7 +309,7 @@ function LetterScene({ onBack, onOpened }: { onBack: () => void; onOpened: () =>
             <button className="sealed-envelope" onClick={openLetter} aria-label="Open love letter">
               <span className="envelope-flap" />
               <span className="wax-seal"><Heart fill="currentColor" /></span>
-              <strong>For Michi</strong>
+              <strong>Untuk {birthday.recipientName}</strong>
             </button>
             <span className="tap-copy">Tap the envelope to open</span>
           </motion.div>
@@ -339,8 +339,8 @@ function CakeScene({ onBack, onComplete }: { onBack: () => void; onComplete: () 
       <FloatingHearts count={blown ? 16 : 6} />
       <Petals />
       <div className="cake-title">
-        <p>A LITTLE CELEBRATION</p>
-        <h1>{blown ? 'May all your wishes come true. ♡' : 'Make a wish, Michi!'}</h1>
+        <p className="birthday-greeting">{birthday.birthdayMessage}</p>
+        <h1>{blown ? 'May all your wishes come true. ♡' : `Make a wish, ${birthday.recipientName}!`}</h1>
       </div>
       <div className="cake-wrap">
         <div className="cake-plate" />
@@ -383,7 +383,7 @@ function SecretScene({ unlocked, onBack }: { unlocked: boolean; onBack: () => vo
         <motion.article className="secret-message" initial={{ y: 30, scale: 0.92, opacity: 0 }} animate={{ y: 0, scale: 1, opacity: 1 }} transition={{ delay: 0.35 }}>
           <Sparkles className="secret-sparkles" />
           <p className="eyebrow">YOU FOUND THE LITTLE SECRET!</p>
-          <h1>For Michi,</h1>
+          <h1>Untuk {birthday.recipientName},</h1>
           <p>{birthday.finalMessage}</p>
           <strong>{birthday.signature} ♡</strong>
         </motion.article>

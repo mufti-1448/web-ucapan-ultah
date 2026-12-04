@@ -1,6 +1,6 @@
 # web-ucapan-ultah
 
-A Little Universe for Michi adalah pengalaman ulang tahun interaktif yang dibangun dengan React, TypeScript, dan Vite.
+A Little Universe for Audrey adalah pengalaman ulang tahun interaktif yang dibangun dengan React, TypeScript, dan Vite.
 
 ## Menjalankan secara lokal
 
@@ -61,5 +61,5 @@ vercel --prod
 
 ## Catatan asset
 
-- Foto kenangan dan font saat ini dimuat dari layanan eksternal, sehingga memerlukan koneksi internet.
-- Musik bersifat opsional. Jika ingin mengaktifkannya, letakkan file audio di `public/audio/birthday-piano.mp3`.
+- Foto kenangan disimpan lokal di `public/memories/`; font dimuat dari Google Fonts dan memerlukan koneksi internet.
+- File musik yang digunakan adalah `public/audio/backsound.mp3`.

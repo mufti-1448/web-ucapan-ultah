@@ -1,29 +1,28 @@
 export type Memory = {
   image: string
-  caption: string
+  caption?: string
   date?: string
   description?: string
 }
 
 export const memories: Memory[] = [
   {
-    image: 'https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85',
-    caption: 'A little moment worth remembering.',
-    date: 'A soft little memory',
+    image: '/memories/foto1.jpeg',
+    caption: 'Momen di mana semuanya mulai terasa berbeda.',
+    date: '5/10/26',
+    description:
+      'Momen di mana semuanya mulai terasa berbeda—dan aku sadar aku ingin mengenalmu lebih jauh lagi.',
   },
   {
-    image: 'https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=85',
-    caption: 'One of my favorite little memories.',
-    date: 'A day to keep',
+    image: '/memories/foto2.jpeg',
+    caption: 'foto si kecik',
+    description:
+      'Salah satu hari sederhana yang selalu berhasil bikin aku senyum tiap kali melihat foto ini lagi.',
   },
   {
-    image: 'https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=900&q=85',
-    caption: 'Some moments deserve to stay forever.',
-    date: 'Close to the heart',
+    image: '/memories/foto3.jpeg',
   },
   {
-    image: 'https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=85',
-    caption: 'And hopefully, many more to come.',
-    date: 'The next little chapter',
+    image: '/memories/foto4.jpeg',
   },
 ]

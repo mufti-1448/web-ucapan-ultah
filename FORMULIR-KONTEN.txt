@@ -2,29 +2,48 @@ FORMULIR KONTEN — A LITTLE UNIVERSE
 Isi bagian di bawah ini. Jika ada bagian yang tidak ingin diubah, tulis: PAKAI DEFAULT.
 
 1. DATA UTAMA
-Nama penerima:
-Tanggal ulang tahun (format YYYY-MM-DD):
-Judul utama website:
-Tagline:
-Ucapan singkat ulang tahun:
+Nama penerima: Audrey Nikita Malika
+Tanggal ulang tahun (format YYYY-MM-DD):2008-12-05
+Judul utama website: A Little Universe for Audrey
+Tagline: Di antara miliaran bintang di semesta, semesta favoritku selalu kamu.
 
-2. ISI SURAT
+Ucapan singkat ulang tahun:Selamat ulang tahun, sayang. Terima kasih sudah hadir, tumbuh, dan membuat hari-hariku terasa jauh lebih berarti.
+
+
+1. ISI SURAT
 Tulis pesan lengkap untuk ditampilkan di surat.
 Pisahkan paragraf dengan satu baris kosong.
 
-Isi surat:
+Isi surat:selamat hari lahir Audrey
+
+selamat bertambah usia yang ke-18 odree 🙌🏻💐
 
 
-3. PESAN RAHASIA DI SECRET GARDEN
+terimakasih yaa odree karena udah selalu kuat hingga kamu bisa bertahan sampai saat ini, walaupun aku tau untuk sampai saat ini ga selalu mudah untuk kamu. 👊🏻
+
+terimakasih bb suda jadi pribadi yang baik untuk diri kamu dan orang orang disekliling kamu, dan juga diusia kamu yang semakin dewasa ini pasti aku harap kamu semakin jadi pribadi yang lebih baik setiap saatnya untuk orang tua dan kaka” kamu, tapi yang pasti terutama untuk diri kamu dan masa depan kamu bb 🫶🏻🤍
+semoga hal baik selalu beriringan dengan kamu, semoga semesta senantiasa berpihak pada kamu, semoga jalanmu untuk mencapai masa depan yang cerah dipermudahkan, teruslah tumbuh, teruslah melangkah & berbahagialah. aku akan selalu bangga setiap proses yang sudah kamu lalui. 🤍
+
+aku harap diusia kamu yang sekarang dan seterusnya kamu selalu dikelilingi banyak banyak kebahagiaan dan keberkahan yaa odree, selain dikelilingi kebahagiaan pastinya kamu juga harus dikelilingi orang orang yang baik dan sayang sm kamu. aku bahagia bisa hadir dihidup kamu dan jadi bagian cerita dihidup kamu dan selalu bangga bisa jadi orang yang kamu sayang dihidup kamu, semoga selalu begitu ya!!!👊🏻👺
+
+terima kasih suda lahir didunia ini odree 🙌🏻
+kehadiranmu membawa kebahagiaan untuk orang orang disekitarmu
+hadir kamu didunia ini adalah kebagiaan, cinta dan hadiah yang tak ternilai untuk orang orang yang sayang selalu mencintai kamu terutama papa mama dan kaka” kamu, yang pasti juga aku 💕💗
+
+semoga doa-doa dan impian kamu terwujud!!
+
+
+1. PESAN RAHASIA DI SECRET GARDEN
 Tulis pesan terakhir yang akan dibuka setelah semua aktivitas selesai.
 
-Pesan rahasia:
+Pesan rahasia:Kalau kamu sudah sampai di titik ini, berarti kamu sudah membuka semua bagian kecil dari "semesta" yang aku buat khusus buat kamu. Aku cuma mau bilang satu hal lagi: aku sayang banget sama kamu, lebih dari yang bisa aku rangkum lewat kata-kata atau baris kode di halaman ini. Terima kasih sudah memilih aku untuk berjalan di sampingmu. Mari kita buat lebih banyak kenangan lagi tahun ini, tahun depan, dan seterusnya.
 
 
-Tanda tangan / nama pengirim:
+
+Tanda tangan / nama pengirim: -kekasih mu, berbinar
 
 
-4. FOTO DAN KENANGAN
+1. FOTO DAN KENANGAN
 Isi detail untuk setiap foto. Saat ini ada 4 slot kenangan.
 Simpan foto di folder public/memories/ dan tulis path seperti:
 /memories/foto-kenangan-1.jpg
@@ -32,14 +51,16 @@ Simpan foto di folder public/memories/ dan tulis path seperti:
 KENANGAN 1
 Path foto: foto1.jpeg
 Caption:
-Tanggal atau label opsional:
-Deskripsi opsional:
+Tanggal atau label opsional: 5/10/26
+Deskripsi opsional:Momen di mana semuanya mulai terasa berbeda—dan aku sadar aku ingin mengenalmu lebih jauh lagi.
+
 
 KENANGAN 2
 Path foto: foto2.jpeg
-Caption:
+Caption: foto si kecik
 Tanggal atau label opsional:
-Deskripsi opsional:
+Deskripsi opsional:Salah satu hari sederhana yang selalu berhasil bikin aku senyum tiap kali melihat foto ini lagi.
+
 
 KENANGAN 3
 Path foto: foto3.jpeg
@@ -53,8 +74,8 @@ Caption:
 Tanggal atau label opsional:
 Deskripsi opsional:
 
-5. MUSIK (OPSIONAL)
-Ingin menambahkan musik? (YA/TIDAK):
+1. MUSIK (OPSIONAL)
+Ingin menambahkan musik? (YA/TIDAK): YA(sudah)
 Nama file audio: backsound.mp3
 Format yang disarankan: MP3
 Simpan file di: public/audio/
