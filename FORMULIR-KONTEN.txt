@@ -30,25 +30,25 @@ Simpan foto di folder public/memories/ dan tulis path seperti:
 /memories/foto-kenangan-1.jpg
 
 KENANGAN 1
-Path foto:
+Path foto: foto1.jpeg
 Caption:
 Tanggal atau label opsional:
 Deskripsi opsional:
 
 KENANGAN 2
-Path foto: foto1.jpg
+Path foto: foto2.jpeg
 Caption:
 Tanggal atau label opsional:
 Deskripsi opsional:
 
 KENANGAN 3
-Path foto:
+Path foto: foto3.jpeg
 Caption:
 Tanggal atau label opsional:
 Deskripsi opsional:
 
 KENANGAN 4
-Path foto:
+Path foto: foto4.jpeg
 Caption:
 Tanggal atau label opsional:
 Deskripsi opsional:
