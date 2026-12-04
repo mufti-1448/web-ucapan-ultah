@@ -102,9 +102,9 @@ export default function App() {
               <div className="garden-path" />
             </div>
             <div className="welcome-content">
-              <motion.div className="welcome-kicker" initial={{ y: 12, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.25 }}>
+              {/* <motion.div className="welcome-kicker" initial={{ y: 12, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.25 }}>
                 <Stars size={14} /> 06 — A TINY GAME
-              </motion.div>
+              </motion.div> */}
               <motion.h1 initial={{ y: 18, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.4 }}>
                 {birthday.mainTitle}
               </motion.h1>

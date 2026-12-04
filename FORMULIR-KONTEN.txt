@@ -1,0 +1,66 @@
+FORMULIR KONTEN — A LITTLE UNIVERSE
+Isi bagian di bawah ini. Jika ada bagian yang tidak ingin diubah, tulis: PAKAI DEFAULT.
+
+1. DATA UTAMA
+Nama penerima:
+Tanggal ulang tahun (format YYYY-MM-DD):
+Judul utama website:
+Tagline:
+Ucapan singkat ulang tahun:
+
+2. ISI SURAT
+Tulis pesan lengkap untuk ditampilkan di surat.
+Pisahkan paragraf dengan satu baris kosong.
+
+Isi surat:
+
+
+3. PESAN RAHASIA DI SECRET GARDEN
+Tulis pesan terakhir yang akan dibuka setelah semua aktivitas selesai.
+
+Pesan rahasia:
+
+
+Tanda tangan / nama pengirim:
+
+
+4. FOTO DAN KENANGAN
+Isi detail untuk setiap foto. Saat ini ada 4 slot kenangan.
+Simpan foto di folder public/memories/ dan tulis path seperti:
+/memories/foto-kenangan-1.jpg
+
+KENANGAN 1
+Path foto:
+Caption:
+Tanggal atau label opsional:
+Deskripsi opsional:
+
+KENANGAN 2
+Path foto:
+Caption:
+Tanggal atau label opsional:
+Deskripsi opsional:
+
+KENANGAN 3
+Path foto:
+Caption:
+Tanggal atau label opsional:
+Deskripsi opsional:
+
+KENANGAN 4
+Path foto:
+Caption:
+Tanggal atau label opsional:
+Deskripsi opsional:
+
+5. MUSIK (OPSIONAL)
+Ingin menambahkan musik? (YA/TIDAK):
+Nama file audio:
+Format yang disarankan: MP3
+Simpan file di: public/audio/
+Path yang akan digunakan: /audio/nama-file.mp3
+
+CATATAN
+- Pastikan tanggal ulang tahun menggunakan format YYYY-MM-DD, contoh: 2026-12-05.
+- Gunakan hanya foto yang memang boleh dipakai dan dibagikan di website.
+- Bagian opsional boleh dikosongkan.
