@@ -17,7 +17,7 @@ export const memories: Memory[] = [
     image: '/memories/foto2.jpeg',
     caption: 'Tiny Audrey, Maximum Cuteness',
     description:
-      'Salah satu foto sederhana yang selalu berhasil bikin aku senyum tiap kali melihat foto ini lagi.',
+      'Salah satu foto sederhana yang selalu berhasil bikin aku senyum tiap kali melihat foto ini.',
   },
   {
     image: '/memories/foto3.jpeg',
