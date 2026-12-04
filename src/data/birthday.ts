@@ -9,5 +9,5 @@ export const birthday = {
   finalMessage:
     'Of all the little places in this universe, this one was made just for you, Michi.\n\nHappy Birthday. I hope your world will always be as beautiful as the flowers in this garden.\n\nYou deserve all the happiness in the world. ♡',
   signature: 'With all my love',
-  musicAssetPath: '/audio/birthday-piano.mp3',
+  musicAssetPath: '/audio/backsound.mp3',
 }

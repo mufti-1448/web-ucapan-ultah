@@ -58,7 +58,7 @@ Ingin menambahkan musik? (YA/TIDAK):
 Nama file audio: backsound.mp3
 Format yang disarankan: MP3
 Simpan file di: public/audio/
-Path yang akan digunakan: /audio/nama-file.mp3
+Path yang akan digunakan: /audio/backsound.mp3
 
 CATATAN
 - Pastikan tanggal ulang tahun menggunakan format YYYY-MM-DD, contoh: 2026-12-05.
